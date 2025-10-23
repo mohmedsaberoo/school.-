@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Tajawal', sans-serif;
+}
+
+body {
+  text-align: center;
+  color: white;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+header {
+  padding: 20px;
+  animation: slideDown 1.5s ease;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.logo {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.8);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  display: block;
+  background: rgba(255,255,255,0.1);
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 15px;
+  padding: 25px;
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.4s;
+}
+
+.card:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  font-size: 18px;
+  background: rgba(255,255,255,0.1);
+  border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+.home {
+  background: linear-gradient(to bottom right, #0077b6, #00b4d8);
+  min-height: 100vh;
+}
+
+/* لكل صفحة لون مميز */
+.school { background: linear-gradient(to bottom right, #1e3c72, #2a5298); }
+.teacher { background: linear-gradient(to bottom right, #8E2DE2, #4A00E0); }
+.science { background: linear-gradient(to bottom right, #2193b0, #6dd5ed); }
+.student { background: linear-gradient(to bottom right, #11998e, #38ef7d); }
+.unity { background: linear-gradient(to bottom right, #FF416C, #FF4B2B); }
+.care { background: linear-gradient(to bottom right, #F7971E, #FFD200); }
+
+.section {
+  padding: 30px;
+}
+
+.section img {
+  width: 60%;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.5);
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease;
+}
+
+.text {
+  background: rgba(255,255,255,0.2);
+  padding: 20px;
+  margin: 0 10%;
+  border-radius: 15px;
+  animation: fadeIn 2s ease;
+}
+
+.text h2 {
+  margin-bottom: 10px;
+}
+
+.text p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+footer b {
+  color: #fff;
+}
